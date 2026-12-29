@@ -1,5 +1,4 @@
 ---
-layout: about
 permalink: /
 title: "Jonathan (Jon) J. Hughes"
 excerpt: "Evolutionary Biologist and Mammalogist"
