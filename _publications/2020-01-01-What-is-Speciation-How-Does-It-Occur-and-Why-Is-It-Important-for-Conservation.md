@@ -1,9 +1,10 @@
 ---
 title: "What is Speciation, How Does It Occur, and Why Is It Important for Conservation?"
 collection: publications
+category: manuscripts
 permalink: /publication/2020-01-01-What-is-Speciation-How-Does-It-Occur-and-Why-Is-It-Important-for-Conservation
+paperurl: 'https://jjh359.github.io/files/2020_coursesource_speciation_and_conservation_teaching.pdf'
 date: 2020-01-01
 venue: 'CourseSource'
-citation: ' Lauren Genova,  Benjamin Johnson,  Frank Castelli,  Lina Arcila,  David Oordt,  Amelia-Juliette Demery,  Nicholas Fletcher,  Ellie Goud,  Katherine Holmes,  Jennifer Houtz,  Mia Howard,  Jonathan Hughes,  Kelsey Jensen,  Henry Kunerth,  Eugene Law,  Elizabeth Lombardi,  Anyi Mazo-Vargas,  Cait McDonald,  Cinnamon Mittan,  Thomas Ryan,  Allison Tracy,  Jennifer Uehling,  Amelia Weiss,  Michelle Smith, &quot;What is Speciation, How Does It Occur, and Why Is It Important for Conservation?.&quot; CourseSource, 2020.'
+authors: "Genova LA&Dagger;, Johnson BB, Castelli FR, Arcila Hern&aacute;ndez, LM, Chang van Oordt DA, Demery A-J, Fletcher NK, Goud EM, Holmes KD, Houtz JL, Howard MM, <b>Hughes JJ</b>, Jensen KH, Kunerth HD, Law EP, Lombardi E, Mazo-Vargas A, McDonald CA, Mittan CS, Ryan TA, Tracy AM, Uehling JJ, Weiss AK, Smith MK"
 ---
-Use [Google Scholar](https://scholar.google.com/scholar?q=What+is+Speciation,+How+Does+It+Occur,+and+Why+Is+It+Important+for+Conservation?){:target="_blank"} for full citation
