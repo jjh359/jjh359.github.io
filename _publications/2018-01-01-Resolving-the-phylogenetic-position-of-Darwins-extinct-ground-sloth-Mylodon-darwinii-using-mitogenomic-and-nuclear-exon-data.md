@@ -6,5 +6,5 @@ permalink: /publication/2018-05-16-Resolving-the-phylogenetic-position-of-Darwin
 date: 2018-05-16
 venue: 'Proceedings of the Royal Society B: Biological Sciences'
 paperurl: 'https://jjh359.github.io/files/2018_mylodon_phylogeny.pdf'
-citation: 'Fr{&eacute;}d{&eacute;}ric Delsuc,  Melanie Kuch,  Gillian Gibb,  **Jonathan Hughes**,  Paul Szpak,  John Southon,  Jacob Enk,  Ana Duggan,  Hendrik Poinar'
+authors: "Fr&eacute;d&eacute;ric Delsuc,  Melanie Kuch,  Gillian Gibb,  **Jonathan Hughes**,  Paul Szpak,  John Southon,  Jacob Enk,  Ana Duggan,  Hendrik Poinar"
 ---
