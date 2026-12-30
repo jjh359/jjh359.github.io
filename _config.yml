@@ -28,7 +28,7 @@ author:
   pronouns         : "they/them"  
   bio              : "Evolutionary biologist studying the diversification of mammals and their genomes"
   location         : "Toronto, ON"
-  employer         : "Arizona State University; McMaster University"
+  employer         : "Arizona State University"
   uri              : # URL
   email            : "jhughe96@asu.edu" 
 
@@ -42,7 +42,7 @@ author:
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
-  researchgate     : "https://www.researchgate.net/profile/Jonathan-Hughes-25"
+  researchgate     : # URL
   scopus           : # URL
   zotero           : # URL
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "jonathan-hughes-89320b9b"
+  linkedin         : # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
