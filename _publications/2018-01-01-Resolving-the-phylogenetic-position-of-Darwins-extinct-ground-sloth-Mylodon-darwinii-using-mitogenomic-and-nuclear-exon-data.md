@@ -1,6 +1,7 @@
 ---
 title: "Resolving the phylogenetic position of Darwin&apos;s extinct ground sloth (Mylodon darwinii) using mitogenomic and nuclear exon data"
 collection: publications
+category: manuscripts
 permalink: /publication/2018-01-01-Resolving-the-phylogenetic-position-of-Darwins-extinct-ground-sloth-Mylodon-darwinii-using-mitogenomic-and-nuclear-exon-data
 date: 2018-01-01
 venue: 'Proceedings of the Royal Society B: Biological Sciences'
